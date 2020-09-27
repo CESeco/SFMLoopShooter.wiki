@@ -1,6 +1,6 @@
 ## You can download Windows Build Here
 
-- [Version 1.0.0](https://drive.google.com/file/d/1j259TeAiwGZdHGZBsnT0z2IDzepX51BL/view?usp=sharing)
+- [Version 1.0.0](https://drive.google.com/file/d/1gcciwul3LLCUbksv63VEWds9i2NWxvhk/view?usp=sharing)
 
 ## Linux Build
 
